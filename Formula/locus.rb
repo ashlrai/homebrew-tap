@@ -70,13 +70,13 @@
 class Locus < Formula
   desc "Identity plane for coding agents — wrong account, impossible"
   homepage "https://github.com/ashlrai/locus"
-  url "https://github.com/ashlrai/locus/archive/refs/tags/v0.6.1.tar.gz"
-  version "0.6.1"
-  sha256 "96a93dee286ee75ad89099548045bb8f07506414a491f9dff6d3ac9d41ffefdd"
+  url "https://github.com/ashlrai/locus/archive/refs/tags/v0.7.2.tar.gz"
+  version "0.7.2"
+  sha256 "26d98194c4cb89a855ce4ce79cc0b106731dd28d3eeaccf963cca4ca04754280"
   license "MIT"
   head "https://github.com/ashlrai/locus.git", branch: "main"
 
-  # Stable source tarball (verify after publishing v0.6.1):
+  # Stable source tarball (verify after publishing v0.7.2):
   #   curl -sL "https://github.com/ashlrai/locus/archive/refs/tags/v#{version}.tar.gz" | shasum -a 256
   # v0.6.1 asset digests (match published .sha256 sidecars):
 #   aarch64-apple-darwin: bc6c2c8280810e330c25361e5acd58084c6f9d0594e1e80a61438ec8b7dd063a
